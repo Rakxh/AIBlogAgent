@@ -1,0 +1,6 @@
+langgraph==1.2.5
+crewai==1.14.7
+tavily-python==0.7.26
+streamlit==1.58.0
+python-dotenv==1.2.2
+pytest==9.1.0
